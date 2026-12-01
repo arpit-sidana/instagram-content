@@ -1,0 +1,214 @@
+{
+  "title": "Instagram research",
+  "status": "Partial coverage",
+  "filters": [],
+  "queries": {
+    "trends": {
+      "columns": [
+        "creator",
+        "country",
+        "identity",
+        "location",
+        "uploadCountry",
+        "audienceCountry",
+        "language",
+        "mediaType",
+        "observedAt",
+        "reportedAt",
+        "publishedAt",
+        "views",
+        "likes",
+        "shares",
+        "saves",
+        "status",
+        "access",
+        "handoff",
+        "font",
+        "filter",
+        "rights",
+        "notes",
+        "observations",
+        "sourceUrl",
+        "id",
+        "title",
+        "themes",
+        "creativeTypes",
+        "summary",
+        "mediaUrl",
+        "audioUrl",
+        "audio",
+        "recipe"
+      ],
+      "rows": [
+        {
+          "creator": "Unknown",
+          "country": "Unknown",
+          "identity": "Unknown",
+          "location": "Unknown",
+          "uploadCountry": "Unknown",
+          "audienceCountry": "Unknown",
+          "language": "Unknown",
+          "mediaType": "Reel",
+          "observedAt": "2026-12-01T21:11:23.421853+00:00",
+          "reportedAt": "2026-11-27T00:00:00Z",
+          "publishedAt": null,
+          "views": null,
+          "likes": null,
+          "shares": null,
+          "saves": null,
+          "status": "Source-report lead",
+          "access": "Instagram not verified",
+          "handoff": "Manual recipe",
+          "font": "Not verified",
+          "filter": "Not verified",
+          "rights": "Check intended account and music rights before use",
+          "notes": "Linked by Later\u2019s November 27 report. Instagram retrieval returned rate limits or unavailable content. Publication date, creator identity, geography and metrics were not verified.",
+          "observations": [],
+          "sourceUrl": "https://later.com/blog/instagram-reels-trends/",
+          "id": "coffee-sound-sync",
+          "title": "Coffee sound-sync gag",
+          "themes": [
+            "Coffee",
+            "Lifestyle"
+          ],
+          "creativeTypes": [
+            "Audio / music",
+            "Shooting / edit style"
+          ],
+          "summary": "A source-reported coffee gag built around music stopping with a small action.",
+          "mediaUrl": "https://www.instagram.com/reel/DfNOAfKJRL7/",
+          "audioUrl": "https://www.instagram.com/reels/audio/28942537692064805/",
+          "audio": "Original audio, per source",
+          "recipe": "HOOK: \u201cA tiny upgrade to my morning.\u201d\nSHOT SLOTS: cup close-up; stir; pause; reaction.\nEDIT: align sound changes with the gesture.\nTEXT: one short line; use your available sans serif.\nFINISH: hold the payoff. Audio availability unverified."
+        },
+        {
+          "creator": "Unknown",
+          "country": "Unknown",
+          "identity": "Unknown",
+          "location": "Unknown",
+          "uploadCountry": "Unknown",
+          "audienceCountry": "Unknown",
+          "language": "Unknown",
+          "mediaType": "Reel",
+          "observedAt": "2026-12-01T21:11:23.421853+00:00",
+          "reportedAt": "2026-11-27T00:00:00Z",
+          "publishedAt": null,
+          "views": null,
+          "likes": null,
+          "shares": null,
+          "saves": null,
+          "status": "Source-report lead",
+          "access": "Instagram not verified",
+          "handoff": "Manual recipe",
+          "font": "Not verified",
+          "filter": "Not verified",
+          "rights": "Check intended account and music rights before use",
+          "notes": "Linked by Later\u2019s November 27 report. Instagram retrieval returned rate limits or unavailable content. Publication date, creator identity, geography and metrics were not verified.",
+          "observations": [],
+          "sourceUrl": "https://later.com/blog/instagram-reels-trends/",
+          "id": "candle-match-cut",
+          "title": "Candle-triggered reveal",
+          "themes": [
+            "Lifestyle"
+          ],
+          "creativeTypes": [
+            "Transition",
+            "Effect"
+          ],
+          "summary": "A source-reported transformation uses a candle action to motivate a reveal.",
+          "mediaUrl": "https://www.instagram.com/p/DefFAolN8pB/",
+          "audioUrl": "https://www.instagram.com/reels/audio/39237750025871160/",
+          "audio": "Original audio, per source",
+          "recipe": "HOOK: \u201cOne small reset.\u201d\nSHOT SLOTS: before; candle close-up; matched after.\nEDIT: lock framing and cut on the gesture.\nTEXT: before / after labels.\nLOOK: match exposure across takes.\nSAFETY: keep flame away from hair or clothing. Native template unverified."
+        },
+        {
+          "creator": "Unknown",
+          "country": "Unknown",
+          "identity": "Unknown",
+          "location": "Unknown",
+          "uploadCountry": "Unknown",
+          "audienceCountry": "Unknown",
+          "language": "Unknown",
+          "mediaType": "Reel",
+          "observedAt": "2026-12-01T21:11:23.421853+00:00",
+          "reportedAt": "2026-11-27T00:00:00Z",
+          "publishedAt": null,
+          "views": null,
+          "likes": null,
+          "shares": null,
+          "saves": null,
+          "status": "Source-report lead",
+          "access": "Instagram not verified",
+          "handoff": "Manual recipe",
+          "font": "Not verified",
+          "filter": "Not verified",
+          "rights": "Check intended account and music rights before use",
+          "notes": "Linked by Later\u2019s November 27 report. Instagram retrieval returned rate limits or unavailable content. Publication date, creator identity, geography and metrics were not verified.",
+          "observations": [],
+          "sourceUrl": "https://later.com/blog/instagram-reels-trends/",
+          "id": "nobody-cares-reveal",
+          "title": "Dismissal-to-personal-reveal hook",
+          "themes": [
+            "Lifestyle",
+            "Cars",
+            "Coffee",
+            "Travel",
+            "Product management",
+            "Tech"
+          ],
+          "creativeTypes": [
+            "Hook",
+            "Narrative format",
+            "Audio / music"
+          ],
+          "summary": "A source-reported outfit format flips dismissal into personal enthusiasm. Other themes are adaptation ideas.",
+          "mediaUrl": "https://www.instagram.com/p/DfwinAwtmA5/",
+          "audioUrl": "https://www.instagram.com/reels/audio/290284018540936/",
+          "audio": "Runaway, per source",
+          "recipe": "HOOK: \u201cNobody notices [small detail]. I do.\u201d\nSHOT SLOTS: context; three specific details; reveal.\nADAPT: car finish, coffee setup, travel kit or product microinteraction.\nTEXT: your own concise wording.\nEDIT: cuts follow the reveal. Choose available licensed audio; source track optional."
+        }
+      ],
+      "source": {
+        "label": "Instagram creative pattern research",
+        "executedAt": "2026-12-01T21:11:23.421853+00:00",
+        "links": [
+          {
+            "label": "Later weekly trend report",
+            "url": "https://later.com/blog/instagram-reels-trends/"
+          }
+        ],
+        "notes": "Secondary source leads; independent Instagram validation unavailable. No view counts or geographic identities inferred. Theme tags include proposed adaptations, not observed niche adoption.",
+        "evidenceFlow": [
+          {
+            "title": "Retrieve source report",
+            "detail": "Open https://later.com/blog/instagram-reels-trends/ using web.run. Use the November 27, 2026 coffee, candle, and outfit entries and their linked media/audio URLs."
+          },
+          {
+            "title": "Attempt original verification",
+            "detail": "Open linked Instagram media and audio. These requests returned HTTP 429 or unavailable content; preserve unknown metrics and geography."
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "View growth",
+            "definition": "Only computed from at least two comparable dated view observations for the same reel. No measurements are currently available."
+          }
+        ]
+      }
+    }
+  },
+  "surface": "dashboard",
+  "id": "dashboard:684de998-8268-4d71-b5d8-4e149ffe99df",
+  "buildStatus": "complete",
+  "exportPreferences": {
+    "selected": null,
+    "destinations": []
+  },
+  "generatedAt": "2026-12-01T21:11:23.421853+00:00",
+  "research": {
+    "lastSuccess": "2026-12-01T21:11:23.421853+00:00",
+    "lastAttempt": "2026-12-01T21:11:23.421853+00:00",
+    "coverage": "Later report retrieved; Instagram attempts rate limited",
+    "sourceReportDate": "2026-11-27"
+  }
+}
