@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "kind": "separate-data-v1",
+  "html": {
+    "path": "index.html",
+    "sha256": "e4480cf0e6997a23e27553dba06e9b1938e7117ef3b9bf8c62eee58406faf51f",
+    "bytes": 2395377
+  },
+  "snapshot": {
+    "path": "snapshot.c43924006fce28e53a9dd9b053a97be76d4e32dfa20de87c5916095a062f31fd.json",
+    "sha256": "c43924006fce28e53a9dd9b053a97be76d4e32dfa20de87c5916095a062f31fd",
+    "bytes": 8667
+  },
+  "runtimeSha256": "916b94ce943116be361cec379e4d341661a4f1f18fee2be142cab27bacd2fa02",
+  "sourceSnapshotSha256": "c43924006fce28e53a9dd9b053a97be76d4e32dfa20de87c5916095a062f31fd"
+}
