@@ -1,0 +1,24 @@
+# Content brief
+
+- Content ID / version:
+- State / next action:
+- Instagram account:
+- Audience / geography / timezone:
+- Creative identity / constraints:
+- Objective / primary outcome:
+- Concept / viewer promise / payoff:
+- Opening options / selection rationale:
+- Research sources / observation dates / confidence:
+- Selected assets / source in-out timecodes / missing shots:
+- Audio version / link / offset / rights / availability checked:
+- Edit decision list / project reference:
+- Export path / version / review findings:
+- Cover / crop:
+- Exact caption / relevant hashtags / accessibility:
+- Tags / collaborators / location if requested:
+- Posting window hypothesis / account evidence:
+- Exact schedule / IANA timezone:
+- Specific posting authorization:
+- Publication state / receipt / permalink:
+- Insights / measurement time / denominators / baseline:
+- Learning / next experiment:
