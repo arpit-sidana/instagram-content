@@ -2,6 +2,14 @@
 
 Arpit’s reusable Instagram production workflow: idea → research → selection → edit → publish → learn.
 
+## Dashboard
+
+[Open Instagram research](https://arpit-sidana.github.io/instagram-content/). GitHub Pages deploys the reviewed snapshot from `main` → `/docs`. The initial three leads have source report links; Instagram metrics and geography remain unverified.
+
+Dashboard features: theme/creative/geography filters, sortable table, browser-local shortlist, filtered CSV/JSON exports, source links, copyable edit recipes and honest refresh timestamps. A new research run and deployment refresh the published snapshot; this is not a live Instagram API connection.
+
+Editable app content is under `dashboard/src/content/dashboard/`, reviewed rows in `dashboard/src/data.json`. See `dashboard/BUILD.md`; a portable scaffold archive is included for reconstruction. Run `node --test tests/research.test.mjs` and `node scripts/build-dashboard.mjs` locally with the Codex Data plugin installed.
+
 ## Four skills
 
 | Skill | Purpose |

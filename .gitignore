@@ -10,3 +10,6 @@ content/
 *.mov
 *.MOV
 *.m4a
+dashboard/dist/
+dashboard/.data-app-offline/
+dashboard/node_modules/
