@@ -1,0 +1,13 @@
+import {existsSync,readFileSync,writeFileSync,mkdirSync,readdirSync,copyFileSync} from 'node:fs';
+import {resolve,join} from 'node:path';
+import {spawnSync} from 'node:child_process';
+const root=resolve(import.meta.dirname,'..');
+const plugin=process.env.DATA_PLUGIN_ROOT||join(process.env.HOME,'.codex/plugins/cache/openai-curated-remote/data-analytics/1.2.2');
+const helper=join(plugin,'output_formats/html/scripts/data-app.mjs');
+if(!existsSync(helper))throw Error('Set DATA_PLUGIN_ROOT to your installed Data plugin directory.');
+const run=spawnSync(process.execPath,[helper,'build','--project-dir',join(root,'dashboard'),'--separate-data'],{stdio:'inherit',env:{...process.env,CODEX_THREAD_ID:'',CODEX_SESSION_ID:''}});
+if(run.status!==0)process.exit(run.status||1);
+mkdirSync(join(root,'docs'),{recursive:true});
+for(const f of readdirSync(join(root,'dashboard/dist')))if(f==='index.html'||f==='data-app-build.json'||/^snapshot\.[a-f0-9]+\.json$/.test(f))copyFileSync(join(root,'dashboard/dist',f),join(root,'docs',f));
+writeFileSync(join(root,'docs/.nojekyll'),'');
+console.log('Built GitHub Pages /docs publication. Review public data before upload.');
