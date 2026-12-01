@@ -1,6 +1,6 @@
 ---
 name: instagram-research
-description: Research Instagram ideas, current trends, music, posting-time hypotheses, and footage selection for a specific audience and creative objective. Use before production or when choosing a reel concept.
+description: Research current Instagram audio, visual styles, creator formats and content ideas by theme and evidence-backed geography; maintain a filterable local trend dashboard and prepare Edits-ready creative recipes. Use for trend discovery, curation and reel concept selection.
 ---
 
 # Instagram research and selection
@@ -19,17 +19,19 @@ Start from an audience promise: who would watch, what they feel or learn, and wh
 
 For existing footage, build a contact sheet or inventory with filenames and timecodes. Identify emotional moments, actions, reveals, visual continuity, usable sound, and missing coverage. Preserve original files. Select for story value, not merely sharpness or attractive scenery.
 
-## Evidence
+## Trend research, dashboard and creative handoff
 
-Research current Instagram examples and official platform guidance using live sources. Record the observation date, link, niche/region, format, hook, sound, available performance figures, and why it is relevant. Label inaccessible, hidden, or estimated metrics. Public views alone do not establish growth velocity, retention, or causality; distinguish a popular sound from a demonstrably rising one. Compare repeated patterns across creators and recent posts rather than one outlier. Never claim a guaranteed viral outcome.
+Read [trend-research.md](references/trend-research.md) for source discovery, theme/cohort filters, visual classification and measured trend claims. Default themes are lifestyle, cars, coffee, travel, product management and tech; accept custom themes and intersections such as US-based, self-described Indian creators. Keep creator base, identity, content location, upload country and audience geography separate. Unknown remains unknown.
 
-For audio, record the exact track/version and Instagram audio link when accessible, observed usage signal and date, mood, tempo/beat moments, lyrical meaning, audience fit, availability on the intended account/region, and rights status. Include an original or appropriately licensed fallback. Spotify availability is not permission to use a recording on Instagram. Do not download commercial music as a default production step.
+Read [dashboard-contract.md](references/dashboard-contract.md) when delivering or refreshing research. Maintain one durable local table dashboard with filters, media/audio links, source/row freshness, observation history and filtered exports. Reuse its saved destination and artifact identity on later runs. A static file or running localhost service has different availability; report the actual usable link. Do not manufacture metrics or seed examples to make the dashboard look complete. If evidence is inaccessible, report the precise access gap and continue independently useful work.
 
-For timing, prefer the account's follower activity and historical comparable posts. Propose test windows in a named timezone. If account evidence is missing, label candidate times as hypotheses; avoid a universal best time. Recheck time-sensitive trend and audio availability before publishing.
+Read [edits-handoff.md](references/edits-handoff.md) for copyable scripts, shot slots, typography/color/edit recipes and verified native template links. Distinguish native Edits templates, saved-source routes, and manual reconstruction. Do not claim a generic recipe/JSON imports into Edits or that an account item was saved without verification.
+
+Research default window: 7 days with 30-day context. Capture fresh observations on each requested refresh; trend analytics require repeated snapshots, not a single high view count. Recheck time-sensitive audio and template availability before the edit handoff. No recurring refresh or account mutation is implied by creating this skill.
 
 ## Decision output
 
-Shortlist concepts with qualitative judgments for identity/audience fit, available footage, opening strength, payoff, distinctiveness, share/save reason, effort, and trend dependence. Explain the tradeoffs without presenting a homemade score as a prediction. Recommend one concept, an alternate, two possible openings, intended payoff, audio candidates, and a proposed timing experiment. Save the rationale and sources in the content brief.
+Return the stable dashboard link, last successful source retrieval and coverage gaps. Recommend the most relevant concepts with their source examples, creative rationale, exact evidence labels and Edits handoff status. Preserve a viable evergreen option, two possible openings for the selected concept, payoff, audio candidates and a posting-time hypothesis grounded in the user's account where available. Update the content brief for the editing stage.
 
 ## Next stage
 
