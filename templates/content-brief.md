@@ -5,6 +5,10 @@
 - Instagram account:
 - Audience / geography / timezone:
 - Creative identity / constraints:
+- First thing to notice / how it should feel:
+- Reference frame, time or slide / what to borrow / what to avoid:
+- Change / keep fixed / example of going too far:
+- Source color profile if known / local recipe and edition / selected looks:
 - Objective / primary outcome:
 - Concept / viewer promise / payoff:
 - Opening options / selection rationale:

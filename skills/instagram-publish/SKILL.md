@@ -1,6 +1,6 @@
 ---
 name: instagram-publish
-description: Prepare, schedule, or publish an Instagram post with the exact asset, cover, caption, audio, account, and time. Use for publishing workflows; execute posting only within specific user authorization or an established mandate.
+description: Prepare, schedule, or publish an Instagram post with the exact asset, cover, caption, audio, account, and time. Use for publishing workflows; post or schedule only after Arpit approves the exact final package.
 ---
 
 # Instagram publishing
@@ -19,7 +19,7 @@ Prepare a concrete package: exact video/version, cover/crop, caption, relevant h
 
 Check the final rendered artifact and preview. Verify current account eligibility, platform constraints, music availability/rights, and scheduler capabilities through the actual app or official documentation. Do not assume an API can reproduce in-app licensed audio or collaborator features. Use a draft/manual handoff if the required feature is unsupported.
 
-Publish or schedule only within the user's specific authorization or established mandate. If authorization is missing, present the completed package and request approval for that exact action. This skill's creation is not an ongoing posting mandate.
+Present the completed package to Arpit and wait for his explicit final approval after review before posting, scheduling, or editing live content. Ask for fresh approval after a material change.
 
 Before submission, check the brief and account for an existing scheduled/published copy. If submission times out or returns an ambiguous result, inspect the account/scheduler before retrying; stop if duplication cannot be ruled out. Never retry blindly.
 

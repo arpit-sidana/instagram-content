@@ -7,6 +7,10 @@ description: Research current Instagram audio, visual styles, creator formats an
 
 ## Shared brief and handoff
 
+When handing off to `$instagram-edit`, record the subject, desired change, protected details, what would go too far and the reference slide or timestamp. These map to `brief.focus`, `change`, `preserve`, `avoid` and `references` in the local editor. Choose a comparable scene and name a visible test for the result. Keep account-specific observations in the private brief.
+
+For a specific saved-post reference, use [Visual reference notes](references/visual-reference.md). Inspect the frames the user names, including interior slides. Separate what is visible from guesses about lenses, software or presets. Carry the observations, source limitations, protected details and an acceptance test for each change to the editing skill. For a revision of existing media, keep the notes with that edition.
+
 Preserve one content brief across stages. Reuse decisions already made; ask for missing context only when it affects this stage. Use the user’s actual creative goals and account evidence, without inferring a niche from unrelated work or a single reel. Distinguish audience timezone from the user’s current timezone.
 
 Use [content-brief.md](assets/content-brief.md) as the working template. Preserve unknowns explicitly. Suggested states: idea → researched → selected → edit-ready → edited → publish-ready → published → reviewed. Advance only when the corresponding output exists.

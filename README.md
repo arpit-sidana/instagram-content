@@ -2,6 +2,29 @@
 
 Arpit’s reusable Instagram production workflow: idea → research → selection → edit → publish → learn.
 
+## Edit locally
+
+Ask `$instagram-edit` to make a short comparison from original files and describe what should stay fixed. The [editing guide](skills/instagram-edit/references/engine.md) explains the decisions, project format and commands. The same [runner](skills/instagram-edit/engine/run.mjs) works in the repository and the installed skill.
+
+With Node 20.11+ and FFmpeg including ffprobe on the path, run the following from the repository root. The editor has no npm dependencies. The dashboard has its own build process.
+
+```sh
+npm run edit -- doctor
+npm run edit -- demo content/editor-demo
+npm test
+```
+
+Open `content/editor-demo/review/Review.html` to try the controls with test patterns. Choose fresh directories for new builds. No login or upload is required.
+
+| Location | Purpose |
+| --- | --- |
+| `skills/instagram-edit/engine/` | Local renderer, color recipes, review controls, media checks and timeline exchange |
+| `skills/instagram-edit/references/` and `scripts/` | Review rubric, region measurements and timing checks |
+| `templates/` and `skills/*/assets/` | Shared blank brief and its portable copies |
+| `tests/` | Synthetic media tests and dashboard logic tests |
+| `content/` and `exports/` | Private local recipes, originals, previews, projects, selections and finished media, excluded from Git |
+| `dashboard/` and `docs/` | Research app source and public snapshot. Keep all personal edits outside both |
+
 ## Dashboard
 
 [Open Instagram research](https://arpit-sidana.github.io/instagram-content/). GitHub Pages deploys the reviewed snapshot from `main` → `/docs`. The initial three leads have source report links; Instagram metrics and geography remain unverified.
@@ -33,7 +56,7 @@ Examples:
 
 ## Capabilities and source control
 
-The skills check available tools during execution. Installation does not establish Instagram access, Meta Edits device control, a scheduler, or a standing publishing mandate. If direct editing is unavailable, the editing skill delivers a timecoded plan and identifies manual actions remaining. Raw footage, music, exports, credentials, and personal briefs are excluded from source control by default.
+The skills check available tools during execution. The local editor prepares media, a private review and a timeline handoff. Native app access and device sync require separate verification. Arpit approves each final package before posting, scheduling or changing live content. Keep raw footage, music, exports, credentials and personal briefs in the ignored locations.
 
 ## Source anchors
 

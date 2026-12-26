@@ -1,0 +1,9 @@
+{
+  "name": "instagram-content",
+  "private": true,
+  "engines": { "node": ">=20.11" },
+  "scripts": {
+    "edit": "node skills/instagram-edit/engine/run.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
