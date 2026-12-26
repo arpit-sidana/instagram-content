@@ -1,6 +1,6 @@
 ---
 name: instagram-research
-description: Research current Instagram audio, visual styles, creator formats and content ideas by theme and evidence-backed geography; maintain a filterable local trend dashboard and prepare Edits-ready creative recipes. Use for trend discovery, curation and reel concept selection.
+description: Research Instagram trends and optimize engagement for Reels, single photos and carousels. Use for emerging audio, posting times, hashtags, location and account tags, Collab options, saved visual references, Edits recipes and the local trend dashboard.
 ---
 
 # Instagram research and selection
@@ -34,6 +34,8 @@ Read [edits-handoff.md](references/edits-handoff.md) for copyable scripts, shot 
 Research default window: 7 days with 30-day context. Capture fresh observations on each requested refresh; trend analytics require repeated snapshots, not a single high view count. Recheck time-sensitive audio and template availability before the edit handoff. No recurring refresh or account mutation is implied by creating this skill.
 
 ## Decision output
+
+For engagement, reach, discoverability or timing requests, use [the engagement guide](references/engagement.md). Also apply it before handing off a selected piece. Prepare one private recommendation per asset, including deliberate omissions. A project-specific review can go straight to the brief and Edits without rebuilding the trend dashboard. A time suggestion, account mention or Collab idea in the brief is never authorization to act.
 
 Return the stable dashboard link, last successful source retrieval and coverage gaps. Recommend the most relevant concepts with their source examples, creative rationale, exact evidence labels and Edits handoff status. Preserve a viable evergreen option, two possible openings for the selected concept, payoff, audio candidates and a posting-time hypothesis grounded in the user's account where available. Update the content brief for the editing stage.
 

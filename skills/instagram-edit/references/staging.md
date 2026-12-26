@@ -28,3 +28,11 @@ On iPhone, a finished movie saved from Files to Photos can be imported through [
 ## Check the cut list
 
 Use a tab-separated timing sheet. For each Picture row use Layer, File, Start frame, End frame exclusive and an optional Description. Start at frame zero. Resolve relative paths inside the pack. Additional Overlay and Audio rows may overlap. From the skill directory, run `node scripts/edits-timeline.mjs /path/to/Timing.tsv 30`. The helper uses ffprobe on each clean shot and emits exact cut positions for integer-frame-rate sequences. Pass a third argument containing a JSON array of observed cut frames to compare with the native timeline. For fractional rates or transitions use the actual presentation timestamps and overlap rules instead.
+
+## Private review notes
+
+Use a project note where supported. Otherwise a clearly marked reference card can sit in the project’s Media panel. Keep it separate from the numbered files and out of all timelines. Do not bake handles, sound suggestions or timing into the creative. Omit private contact details and sensitive data. Keep exact copy, emoji, source links, limitations and alternatives in the private brief.
+
+From this skill run `node scripts/review-card.mjs NOTE.json NEW.png`. The input has a short `title`, a `subtitle` and one to five `sections`, each with a `label` and one to three short strings in `lines`. Break lines manually, aim for 40 characters or fewer per line and inspect the output. Requires FFmpeg with drawtext and the macOS supplemental Arial, Arial Bold and Georgia fonts or provide absolute font paths as `fonts.regular`, `fonts.bold` and `fonts.title`. Use plain text with supported glyphs.
+
+Only import the card to Media after assembling the intended content. Check the timeline before and after, reopen and verify the note persists. If the app auto-inserts notes into the cut or discards unused media, keep the brief separately. Distinguish a finished film staged as a single clip from an editable assembly. For a swipe post keep all ordered individual assets, including motion. A timed sequence is only a proof. Do not post, send invitations or transfer projects without the requested scope.

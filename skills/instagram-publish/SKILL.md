@@ -13,7 +13,17 @@ Use [content-brief.md](assets/content-brief.md) as the working template. Preserv
 
 Use available connectors before UI automation. Check actual capabilities before promising app control or account access. Keep source footage, downloaded music, credentials, Insights, and personal production artifacts out of skill-source commits unless requested.
 
-# Publishing
+## Engagement preflight
+
+For each Reel, photo or carousel, read the engagement section in the private brief. If absent, complete it before review. Identify the audience benefit, strongest cover and opening, caption lead, any useful search terms and the single outcome to measure. Check the final caption against the actual footage or slide order. Keep useful copy visible before any optional hashtags.
+
+Verify individual handles and place spellings from primary sources. Keep a photo tag or caption mention distinct from co-authorship. Show the exact account, placement, reason, consent, expected audience and any material relationship. Drop speculative handles, unnecessary geotags, generic hashtag blocks and campaigns with unapproved reuse terms. Only include an optional action in the final package after it is chosen.
+
+Refresh audio signals and availability for the destination, region and format on the decision day. Recheck rights and final mix, including any motion in a carousel. Show the proposed time in the audience and creator zones with evidence, confidence and an alternative. If Insights are missing, call it a test. Separate all proposals from the chosen final settings.
+
+Treat “keep in Edits” and “do not post” as stop instructions. Leave proposals private. Never send a Collab invite, apply tags, enable cross-posting, run a trial, schedule or publish on the strength of a recommendation. For a later change of scope, present exact content, media, account, destination, audience, timing and every outward action for fresh, specific approval.
+
+## Publishing
 
 Prepare a concrete package: exact video/version, cover/crop, caption, relevant hashtags if useful, audio/offset, accessibility text or captions, intended account, destination, tags/collaborators, and local date/time with IANA timezone. Do not add location or tag people speculatively.
 

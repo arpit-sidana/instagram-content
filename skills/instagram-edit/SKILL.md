@@ -1,6 +1,6 @@
 ---
 name: instagram-edit
-description: Curate and edit Instagram Reels, photo carousels and mixed-media posts from original footage and saved references. Use for selection, travel maps, framing, grading, type, sound, Meta Edits projects, export review and private Instagram drafts.
+description: Curate and edit Instagram Reels, photos and mixed carousels. Use for selection, travel maps, framing, grading, type, sound, engagement review, Meta Edits projects, export review and private Instagram drafts.
 ---
 
 # Instagram editing
@@ -56,6 +56,16 @@ Set a consistent type hierarchy and record font, size, spacing and placement. Us
 For repeatable edits, follow [color comparisons and Meta Edits staging](references/staging.md). Keep the approved edit, compare alternate grades at matching times, and remember selections separately for each item. Use Meta Edits when requested and available. Check the native timeline against the cut list with [edits-timeline.mjs](scripts/edits-timeline.mjs). When the app is unavailable, render locally where possible and supply timed rebuild steps for any requested native project.
 
 Watch the full export and swipe through the numbered slides at phone size. Check the first and last frames, order, crop, spelling, color, flicker and compression. Verify dimensions, duration, frame rate and sound sync. Check for clipping on headphones and phone speakers when available. Report any untested checks. Deliver versioned files, cover, captions, audio notes, project reference and a clean master where practical.
+
+## Engagement review in Edits
+
+Complete the private engagement section of [the brief](assets/content-brief.md) for every finished piece. Carry through verified recommendations from `$instagram-research` when available. Preserve the approved grade, cut, slide order and mix. Offer alternatives separately. Use recent posts on the account to find a fresh angle, avoiding a repeat of a collaborator’s hook.
+
+- On a Reel, inspect the cover, first moving frame, muted first seconds, payoff timestamp and the last-to-first cut. Protect meaningful speech, quiet and ambient sound. Check any replacement against a clean mix before proposing it. Never stack tracks to chase a trend.
+- On a photo, check the focal point, crop and first caption line together. For a carousel, make frames 1 and 2 each intelligible alone, justify the swipe, inspect any embedded motion and end on a payoff. Keep numbered originals and slide descriptions separate from video proofs. Verify mixed-media audio support in the intended account and format.
+- Include one primary outcome, location, optional hashtags, credited people or places, a separate Collab decision, dated sound evidence, and an audience-local test window with confidence. Keep weak guesses out of the actual caption. A deliberate omission is valid for any optional field.
+
+If asked to keep work in Edits, stop there. See [private review notes](references/staging.md#private-review-notes). Keep metadata off the cut. No invites, live tags, publishing, scheduling or transfer to Instagram drafts.
 
 ## Private drafts
 

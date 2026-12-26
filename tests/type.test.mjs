@@ -88,3 +88,20 @@ test('rejects clipping, unsupported glyphs, malformed font and invalid inputs wi
   assert.equal(existsSync(dest),false);
   assert.equal(readFileSync(broken,'utf8'),'invalid');
 });
+
+test('private review card is standalone and refuses malformed sections or overwrites',{skip},t=>{
+  const {dir,dest,line}=fixture(t)
+  const input=join(dir,'note.json'), fonts={regular:line.font,bold:line.font,title:line.font}
+  const note={title:'Test film',subtitle:'Short review',fonts,sections:[{label:'TEST',lines:['One cue']}]}
+  const run=()=>spawnSync(process.execPath,['skills/instagram-edit/scripts/review-card.mjs',input,dest],{encoding:'utf8'})
+  writeFileSync(input,JSON.stringify({...note,sections:[]}))
+  assert.match(run().stderr,/one to five sections/)
+  assert.equal(existsSync(dest),false)
+  writeFileSync(input,JSON.stringify(note))
+  const result=run()
+  assert.equal(result.status,0,result.stderr)
+  const before=readFileSync(dest)
+  assert.deepEqual([before.readUInt32BE(16),before.readUInt32BE(20)],[1250,1820])
+  assert.match(run().stderr,/EEXIST/)
+  assert.deepEqual(readFileSync(dest),before)
+})

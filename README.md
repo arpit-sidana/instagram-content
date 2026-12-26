@@ -2,6 +2,10 @@
 
 Arpit’s reusable Instagram production workflow: idea → research → selection → edit → publish → learn.
 
+## Prepare an engagement review
+
+Use the [engagement guide](skills/instagram-research/references/engagement.md) and a private copy of the [brief](templates/content-brief.md) for each Reel, photo or carousel. Track evidence for audio, account tags, collaborations, place names and timing. Keep review notes separate from the finished media in [Edits](skills/instagram-edit/references/staging.md#private-review-notes). Compare authorized Insights exports with the [offline learning skill](skills/instagram-learn/SKILL.md). These steps do not submit or schedule anything.
+
 ## Edit locally
 
 Ask `$instagram-edit` to make a short comparison from original files and describe what should stay fixed. The [editing guide](skills/instagram-edit/references/engine.md) explains the decisions, project format and commands. The same [runner](skills/instagram-edit/engine/run.mjs) works in the repository and the installed skill.
