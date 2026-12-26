@@ -13,6 +13,8 @@ Translate ordinary language into the private brief's focus, change, preserve, av
 
 Use `plan`, `build` and `verify` for a fresh edition. Open Review.html for comparison, then `collect` the chosen files. Use the separate clean clips and mix for native editing. For complex moving masks, test the FCPXML handoff in a suitable editor when available. Distinguish generated interchange files from a verified native project. A saved look or a finished render never authorizes publishing.
 
+When Resolve is requested or a native grade will improve the result, follow [Resolve projects and masters](references/resolve.md). Run `node engine/run.mjs resolve RESOLVE.json NEW_DIR` from this skill. Use a new local project with one timeline per film and a separate postcard bin. Keep the original grade selections, clean clips, working mix, per-shot tables, project backup and rendered files together. Verify each timeline against the timing sheet and protect existing projects. Use the separate render step only after checking the cut.
+
 ## Brief and sources
 
 Carry one [content brief](assets/content-brief.md) across stages. Reuse the user's decisions and record gaps that affect the edit. Keep audience geography and time zone unknown unless supported by account evidence. Advance the brief only as each output is verified. Check available connectors, the requested app and reachable devices before promising a project or draft. Keep originals untouched and personal media, briefs, credentials and exports out of skill commits.

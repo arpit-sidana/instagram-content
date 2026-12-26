@@ -6,6 +6,7 @@ import {build,plan,json} from './project.mjs'
 import {verify} from './check.mjs'
 import {collect,generateReview} from './review.mjs'
 import {normalizeHLG} from './normalize.mjs'
+import {prepareResolve} from './resolve.mjs'
 import {exportTimeline} from './interchange.mjs'
 import {LOOKS,writeLooks} from './grade.mjs'
 
@@ -22,6 +23,7 @@ const help = `Instagram editing · local commands
   looks NEW_DIR
   hlg SOURCE.mov NEW.mp4 [FPS] [MAX_LONG_EDGE] [IN_SECONDS] [DURATION]
   xml STAGE_DIR FPS NAME NEW.fcpxml
+  resolve RESOLVE.json NEW_DIR
 
 Use fresh folders under content/ or exports/ for private work.
 The engine makes local renders. It cannot publish or change any social account.`
@@ -109,6 +111,7 @@ function main([cmd,...args]){
     case 'collect':need(args,3);return console.log(collect(at(0),catalog(),json(at(1)),at(2)))
     case 'looks':need(args,1);fs.mkdirSync(at(0));return console.log(writeLooks(at(0)).map(l=>l.name).join(' · '))
     case 'xml':need(args,4);exportTimeline(at(0),Number(args[1]),args[2],at(3));return console.log(at(3))
+    case 'resolve':need(args,2);return console.log(JSON.stringify(prepareResolve(at(0),at(1)),null,2))
     case 'hlg': {
       if(args.length<2||args.length>6)throw Error(help)
       if(fs.lstatSync(at(1),{throwIfNoEntry:false}))throw Error('Choose a new destination for the SDR file')

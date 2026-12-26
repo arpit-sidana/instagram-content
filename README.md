@@ -16,6 +16,8 @@ npm test
 
 Open `content/editor-demo/review/Review.html` to try the controls with test patterns. Choose fresh directories for new builds. No login or upload is required.
 
+For editable timelines in DaVinci Resolve, use the [local Resolve workflow](skills/instagram-edit/references/resolve.md). Run `npm run edit -- resolve RESOLVE.json NEW_DIR` to prepare private project and render scripts. The commands for creating the project and rendering ProRes masters run separately inside Resolve.
+
 | Location | Purpose |
 | --- | --- |
 | `skills/instagram-edit/engine/` | Local renderer, color recipes, review controls, media checks and timeline exchange |
